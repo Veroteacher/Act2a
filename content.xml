@@ -1,0 +1,892 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260416204246K2GY7F</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202604162042460KLVVX</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Situación de Aprendizaje 5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Life then, now and tomorrow</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Verónica García Fernández</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1776363714133</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mo1t39z9-kz2s29noe</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Página nueva</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo1t39z9-kz2s29noe</odePageId>
+      <odeBlockId>block-1776027720024-h9bx3o1fm</odeBlockId>
+      <blockName>Situación de Aprendizaje 5. &quot;Life then, now and tomorrow&quot;</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo1t39z9-kz2s29noe</odePageId>
+          <odeBlockId>block-1776027720024-h9bx3o1fm</odeBlockId>
+          <odeIdeviceId>idevice-1776027720010-2v64ntto0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="Duración 2-3 semanas">Duración 2-3 semanas</span></dt><dd>2-3 semanas</dd></div><div class="inline"><dt><span title="Agrupamientos flexibles: individual, expertos y grupos de 3.">Agrupamientos flexibles: individual, expertos y grupos de 3.</span></dt><dd>Alumnado de 4ºESO</dd></div></dl><p>Nivel: 4º ESO </p>
+<p>Duración: 3 semanas (12 sesiones)</p>
+<p>Materias implicadas: Inglés, Geografía e Historia y Tecnología de la Información y la Comunicación.</p>
+<p>Agrupamientos flexibles: sesiones de trabajo individual, en grupos de expertos y en grupos de 3.</p>
+<p>Productos finales: infografía y vídeo o podcast.<br /></p>
+<p>Herramientas: dispositivos electrónicos (tablets, portátiles y sala TIC), navegadores para la búsqueda de información, móvil para la grabación del vídeo, sala de radio para el podcast, recursos analógicos tradicionales (material de escritura, libretas, libros de texto, fotocopias, etc).</p></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776027720010-2v64ntto0","textInfoDurationInput":"2-3 semanas","textInfoDurationTextInput":"Duración 2-3 semanas","textInfoParticipantsInput":"Alumnado de 4ºESO","textInfoParticipantsTextInput":"Agrupamientos flexibles: individual, expertos y grupos de 3.","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"Duración 2-3 semanas\">Duración 2-3 semanas</span></dt><dd>2-3 semanas</dd></div><div class=\"inline\"><dt><span title=\"Agrupamientos flexibles: individual, expertos y grupos de 3.\">Agrupamientos flexibles: individual, expertos y grupos de 3.</span></dt><dd>Alumnado de 4ºESO</dd></div></dl><p>Nivel: 4º ESO </p>\n<p>Duración: 3 semanas (12 sesiones)</p>\n<p>Materias implicadas: Inglés, Geografía e Historia y Tecnología de la Información y la Comunicación.</p>\n<p>Agrupamientos flexibles: sesiones de trabajo individual, en grupos de expertos y en grupos de 3.</p>\n<p>Productos finales: infografía y vídeo o podcast.<br /></p>\n<p>Herramientas: dispositivos electrónicos (tablets, portátiles y sala TIC), navegadores para la búsqueda de información, móvil para la grabación del vídeo, sala de radio para el podcast, recursos analógicos tradicionales (material de escritura, libretas, libros de texto, fotocopias, etc).</p></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo1t39ze-57ggvidvj</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. Intención educativa</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>1. Intención educativa</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo1t39ze-57ggvidvj</odePageId>
+      <odeBlockId>block-1776028317056-h0e2w1tav</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo1t39ze-57ggvidvj</odePageId>
+          <odeBlockId>block-1776028317056-h0e2w1tav</odeBlockId>
+          <odeIdeviceId>idevice-1776028317053-aybtqv1we</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>JUSTIFICACIÓN</strong></p>
+<p>La situación de aprendizaje va dirigida a alumnado  de 4º ESO, aunque se añaden algunas propuestas de ampliación para que pueda ser usada en otros grupos. La duración aproximada es de 3 semanas y está diseñada para ser realizada en el tercer trimestre.  </p>
+<p><strong>IMPACTO ESPERADO</strong></p>
+<p>Aumentar la motivación al aplicar contenidos de forma práctica y creativa.<br />Desarrollar la competencia lingüística, plurilingüe y digital.<br />Fomentar el trabajo en equipo y la resolución de problemas.<br />Promover la autonomía del alumnado.</p>
+<p><strong>Relación de la SdA con los ODS y Retos del siglo XXI. </strong></p>
+<p>Esta situación de aprendizaje ha sido diseñada teniendo en cuenta los elementos del currículo: se trabajan varios de los saberes básicos del nivel, se desarrollan tanto las competencias clave como las específicas de la materia y será evaluada de acuerdo con los criterios de evaluación que establece el currículo.  </p>
+<p><br />Las tareas incluidas están estrechamente relacionadas con los desafíos del siglo XXI así como con los Objetivos de Desarrollo Sostenible, en particular el Objetivo número 4 (Educación de calidad), y el Objetivo número 8 (Trabajo decente y crecimiento económico).</p>
+<p>Además, esta SdA prepara al alumnado para enfrentarse a alguno de los grandes retos educativos del siglo XXI como identificar las situaciones de inequidad y desarrollar sentimientos de empatía, así como formar parte de un proyecto colectivo a la vez que adquieren confianza  en el conocimiento como moto del desarrollo.</p>
+<p><br /></p>
+<pre>Obra publicada con Licencia Creative Commons Reconocimiento Compartir igual 4.0</pre>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776028317053-aybtqv1we","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>JUSTIFICACIÓN</strong></p>\n<p>La situación de aprendizaje va dirigida a alumnado  de 4º ESO, aunque se añaden algunas propuestas de ampliación para que pueda ser usada en otros grupos. La duración aproximada es de 3 semanas y está diseñada para ser realizada en el tercer trimestre.  </p>\n<p><strong>IMPACTO ESPERADO</strong></p>\n<p>Aumentar la motivación al aplicar contenidos de forma práctica y creativa.<br />Desarrollar la competencia lingüística, plurilingüe y digital.<br />Fomentar el trabajo en equipo y la resolución de problemas.<br />Promover la autonomía del alumnado.</p>\n<p><strong>Relación de la SdA con los ODS y Retos del siglo XXI. </strong></p>\n<p>Esta situación de aprendizaje ha sido diseñada teniendo en cuenta los elementos del currículo: se trabajan varios de los saberes básicos del nivel, se desarrollan tanto las competencias clave como las específicas de la materia y será evaluada de acuerdo con los criterios de evaluación que establece el currículo.  </p>\n<p><br />Las tareas incluidas están estrechamente relacionadas con los desafíos del siglo XXI así como con los Objetivos de Desarrollo Sostenible, en particular el Objetivo número 4 (Educación de calidad), y el Objetivo número 8 (Trabajo decente y crecimiento económico).</p>\n<p>Además, esta SdA prepara al alumnado para enfrentarse a alguno de los grandes retos educativos del siglo XXI como identificar las situaciones de inequidad y desarrollar sentimientos de empatía, así como formar parte de un proyecto colectivo a la vez que adquieren confianza  en el conocimiento como moto del desarrollo.</p>\n<p><br /></p>\n<pre>Obra publicada con Licencia Creative Commons Reconocimiento Compartir igual 4.0</pre>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo1t39ze-xcf2cwaqm</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. Elementos curriculares</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo1t39ze-xcf2cwaqm</odePageId>
+      <odeBlockId>block-1776029442009-w4qg4pym2</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo1t39ze-xcf2cwaqm</odePageId>
+          <odeBlockId>block-1776029442009-w4qg4pym2</odeBlockId>
+          <odeIdeviceId>idevice-1776029442006-58m2t550p</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Competencias clave (descriptores operativos/perfil de salida)</strong></p>
+<p>Esta situación de aprendizaje contribuye al desarrollo de las siguientes competencias clave:</p>
+<ul>
+<li>Competencia en Comunicación Lingüística (comprensión y producción de textos orales y escritos) CCL1, 2 y 3</li>
+<li>Competencia Plurilingüe (uso de estrategias de aprendizaje y comunicación) CP 1 y 2</li>
+<li>Competencia Digital (uso de herramientas digitales para la búsqueda de información y realización de tareas) CD1 y 3</li>
+<li>Competencia Personal, Social y de Aprender a Aprender (planificación de tareas, aprendizaje a partir del error) CPSAA 4</li>
+<li>Competencia Ciudadana (seleccionar categorías de interés para realizar una infografía de interés con perspectiva de futuro) CC 1</li>
+<li>Competencia en Conciencia y Expresión Culturales (uso creativo de diferentes soportes para la presentación del producto final) CCEC 3</li>
+</ul>
+<p><strong>Competencias específicas  </strong><br />Al ser el Inglés una materia en la que se trabaja de manera transversal, a través de esta situación de aprendizaje se trabajan casi todas las competencias específicas.</p>
+<p><em>Competencia Específica 1: Comprensión de textos orales, escritos y multimodales</em>. Comprender e interpretar las ideas principales y las líneas argumentales básicas de textos expresados en la lengua estándar, buscando fuentes fiables y haciendo uso de estrategias de inferencia y comprobación de significados, para responder a las necesidades comunicativas planteadas</p>
+<p><em>Competencia Específica 2: Producción de textos orales, escritos y multimodales.</em> Producir textos originales, de creciente extensión, claros, bien organizados y detallados, usando estrategias tales como la planificación, la síntesis, la compensación o la autorreparación, para expresar ideas y argumentos de forma creativa, adecuada y coherente, de acuerdo con propósitos comunicativos concretos.</p>
+<p><em>Competencia Específica 3. Interacción.</em> Interactuar activamente con otras personas, con suficiente fluidez y precisión y con espontaneidad, usando estrategias de cooperación y empleando recursos analógicos y digitales, para responder a propósitos comunicativos en intercambios respetuosos con las normas de cortesía.</p>
+<p><em>Competencia Específica 5. Ampliación y uso de los repertorios lingüísticos.</em> Ampliar y usar los repertorios lingüísticos personales entre distintas lenguas y variedades, reflexionando de forma crítica sobre su funcionamiento, y haciendo explícitos y compartiendo las estrategias y los conocimientos propios, para mejorar la respuesta a sus necesidades comunicativas.</p>
+<p><em>Competencia Específica 6. 6. Valoración y adecuación a la diversidad lingüística, cultural y artística. </em>Valorar críticamente y adecuarse a la diversidad lingüística, cultural y artística a partir de la lengua extranjera, reflexionando y compartiendo las semejanzas y las diferencias entre lenguas y culturas, para actuar de forma empática, respetuosa y eficaz, y fomentar la comprensión mutua en situaciones interculturales.</p>
+<p><br /></p>
+<p><strong>CRITERIOS DE EVALUACIÓN</strong></p>
+<p>1.1. Extraer y analizar las ideas principales, la información relevante y las implicaciones generales de textos de cierta longitud, bien organizados y de cierta complejidad, orales, escritos y multimodales, sobre temas de relevancia personal o de interés público, tanto concretos como abstractos, expresados de forma clara y en la lengua estándar, incluso en entornos moderadamente ruidosos, a través de diversos soportes.</p>
+<p>1.2. Interpretar y valorar de manera crítica el contenido, la intención y los rasgos discursivos de textos de cierta longitud y complejidad, con especial énfasis en los textos académicos y de los medios de comunicación, así como de textos de ficción, sobre temas generales o más específicos, de relevancia personal o de interés público.</p>
+<p>2.1. Expresar oralmente con suficiente fluidez y corrección textos claros, coherentes, bien organizados, adecuados a la situación comunicativa y en diferentes registros sobre asuntos de relevancia personal o de interés público conocidos por el alumnado, con el fin de describir, narrar, argumentar e informar, en diferentes soportes, utilizando recursos verbales y no verbales, así como estrategias de planificación, control, compensación y cooperación.</p>
+<p>2.2. Redactar y difundir textos detallados de cierta extensión y complejidad y de estructura clara, adecuados a la situación comunicativa, a la tipología textual y a las herramientas analógicas y digitales utilizadas, corrigiendo errores que dificulten o impidan la comprensión, reformulando y organizando de manera coherente información e ideas de diversas fuentes y justificando las propias opiniones, sobre asuntos de relevancia personal o de interés público conocidos por el alumnado, haciendo un uso ético del lenguaje, respetando la propiedad intelectual y evitando<br />el plagio.</p>
+<p>3.1. Planificar, participar y colaborar asertiva y activamente, a través de diversos soportes, en situaciones interactivas sobre temas de relevancia personal o de interés público conocidos por el alumnado, mostrando iniciativa, empatía y respeto por la cortesía lingüística y la etiqueta digital, así como por las diferentes necesidades, ideas, inquietudes, iniciativas y motivaciones de las personas participantes en la interacción, y ofreciendo explicaciones, argumentos y<br />comentarios.</p>
+<p>3.2. Seleccionar, organizar y utilizar, de forma flexible y en diferentes entornos, estrategias adecuadas para iniciar, mantener y terminar la comunicación, tomar y ceder la palabra, solicitar y formular aclaraciones y explicaciones, reformular, comparar y contrastar, resumir, colaborar, debatir, resolver problemas y gestionar situaciones comprometidas.</p>
+<p>5.1. Comparar y contrastar las semejanzas y diferencias entre distintas lenguas reflexionando sobre su funcionamiento y estableciendo relaciones entre ellas.</p>
+<p>5.2. Utilizar con iniciativa y de forma creativa los conocimientos y las estrategias de mejora de la capacidad de comunicar y de aprender la lengua extranjera con apoyo de otras personas y de soportes analógicos y digitales.</p>
+<p>6.1. Actuar de forma adecuada, empática y respetuosa en situaciones interculturales construyendo vínculos entre las diferentes lenguas y culturas, analizando y rechazando cualquier tipo de discriminación, prejuicio y estereotipo, y solucionando aquellos factores socioculturales que dificulten la comunicación.</p>
+<p><strong>SABERES BÁSICOS</strong></p>
+<p><strong></strong></p>
+<p><strong>A.Comunicación <br /></strong>- Autoconfianza e iniciativa. El error como parte integrante del proceso de aprendizaje. </p>
+<p>− Estrategias de uso común para la planificación, ejecución, control y reparación de la comprensión, la producción y la coproducción de textos orales, escritos y multimodales.</p>
+<p>− Funciones comunicativas de uso común adecuadas al ámbito y al contexto comunicativo: escribir el guion del video o podcast, borrador de la infografía. </p>
+<p>- Modelos contextuales y géneros discursivos de uso común en la comprensión, producción y coproducción de textos orales, escritos y multimodales, breves y sencillos, literarios y no literarios: infografía y podcast. </p>
+<p>− Unidades lingüísticas de uso común y significados asociados a dichas unidades: forma verbales personales y no personales que indiquen acciones complejas, conjeturas o posibilidades del tiempo presente, pasado y futuro. </p>
+<p>− Léxico de uso común y de interés para el alumnado.</p>
+<p>− Convenciones ortográficas de uso común y significados e intenciones comunicativas asociados a los formatos, patrones y elementos gráficos. </p>
+<p>− Convenciones y estrategias conversacionales de uso común, en formato síncrono o asíncrono, para iniciar, mantener y terminar la comunicación, expresar el propósito y el resultado. </p>
+<p>− Recursos para el aprendizaje y estrategias de uso común de búsqueda y selección de información: diccionarios, libros de consulta, bibliotecas, recursos digitales e informáticos, etc. </p>
+<p>− Respeto de la propiedad intelectual y derechos de autor sobre las fuentes consultadas y contenidos utilizados. </p>
+<p>− Herramientas analógicas y digitales de uso común para la comprensión, producción y coproducción oral, escrita y multimodal; y plataformas virtuales de interacción, cooperación y colaboración educativa (aulas virtuales, videoconferencias, herramientas digitales colaborativas, etc.) para el aprendizaje, la comunicación y el desarrollo de proyectos con hablantes o estudiantes de la lengua extranjera. </p>
+<p><strong>B.Plurilingüismo </strong><br />-Estrategias y técnicas para responder eficazmente y con niveles crecientes de fluidez, adecuación y corrección a una necesidad comunicativa concreta a pesar de las limitaciones derivadas del nivel de competencia en la lengua extranjera y en las demás lenguas del repertorio lingüístico propio. </p>
+<p>− Estrategias de uso común para identificar, organizar, retener, recuperar y utilizar creativamente unidades lingüísticas (léxico, morfosintaxis, patrones sonoros, etc.) a partir de la comparación de las lenguas y variedades que conforman el repertorio lingüístico personal. </p>
+<p>− Estrategias y herramientas de uso común para la autoevaluación, la coevaluación y la autorreparación, analógicas y digitales, individuales y cooperativas. </p>
+<p>− Expresiones y léxico específico de uso común para intercambiar ideas sobre la comunicación, la lengua, el aprendizaje y las herramientas de comunicación y aprendizaje (metalenguaje). </p>
+<p><strong>C.Interculturalidad </strong><br />- La lengua extranjera como medio de comunicación interpersonal e internacional, fuente de información y como herramienta de participación social y de enriquecimiento personal.</p>
+<p>− Aspectos socioculturales y sociolingüísticos de uso común relativos a la vida cotidiana, las condiciones de vida y las relaciones interpersonales; convenciones sociales de uso común; lenguaje no verbal, cortesía lingüística y etiqueta digital; cultura, normas, actitudes, costumbres y valores propios de países donde se habla la lengua extranjera.</p>
+<p>− Estrategias de uso común para entender y apreciar la diversidad lingüística, cultural y artística, atendiendo a valores eco-sociales y democráticos. </p>
+<p>− Estrategias de uso común de detección y actuación ante usos discriminatorios del lenguaje verbal y no verbal. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776029442006-58m2t550p","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Competencias clave (descriptores operativos/perfil de salida)</strong></p>\n<p>Esta situación de aprendizaje contribuye al desarrollo de las siguientes competencias clave:</p>\n<ul>\n<li>Competencia en Comunicación Lingüística (comprensión y producción de textos orales y escritos) CCL1, 2 y 3</li>\n<li>Competencia Plurilingüe (uso de estrategias de aprendizaje y comunicación) CP 1 y 2</li>\n<li>Competencia Digital (uso de herramientas digitales para la búsqueda de información y realización de tareas) CD1 y 3</li>\n<li>Competencia Personal, Social y de Aprender a Aprender (planificación de tareas, aprendizaje a partir del error) CPSAA 4</li>\n<li>Competencia Ciudadana (seleccionar categorías de interés para realizar una infografía de interés con perspectiva de futuro) CC 1</li>\n<li>Competencia en Conciencia y Expresión Culturales (uso creativo de diferentes soportes para la presentación del producto final) CCEC 3</li>\n</ul>\n<p><strong>Competencias específicas  </strong><br />Al ser el Inglés una materia en la que se trabaja de manera transversal, a través de esta situación de aprendizaje se trabajan casi todas las competencias específicas.</p>\n<p><em>Competencia Específica 1: Comprensión de textos orales, escritos y multimodales</em>. Comprender e interpretar las ideas principales y las líneas argumentales básicas de textos expresados en la lengua estándar, buscando fuentes fiables y haciendo uso de estrategias de inferencia y comprobación de significados, para responder a las necesidades comunicativas planteadas</p>\n<p><em>Competencia Específica 2: Producción de textos orales, escritos y multimodales.</em> Producir textos originales, de creciente extensión, claros, bien organizados y detallados, usando estrategias tales como la planificación, la síntesis, la compensación o la autorreparación, para expresar ideas y argumentos de forma creativa, adecuada y coherente, de acuerdo con propósitos comunicativos concretos.</p>\n<p><em>Competencia Específica 3. Interacción.</em> Interactuar activamente con otras personas, con suficiente fluidez y precisión y con espontaneidad, usando estrategias de cooperación y empleando recursos analógicos y digitales, para responder a propósitos comunicativos en intercambios respetuosos con las normas de cortesía.</p>\n<p><em>Competencia Específica 5. Ampliación y uso de los repertorios lingüísticos.</em> Ampliar y usar los repertorios lingüísticos personales entre distintas lenguas y variedades, reflexionando de forma crítica sobre su funcionamiento, y haciendo explícitos y compartiendo las estrategias y los conocimientos propios, para mejorar la respuesta a sus necesidades comunicativas.</p>\n<p><em>Competencia Específica 6. 6. Valoración y adecuación a la diversidad lingüística, cultural y artística. </em>Valorar críticamente y adecuarse a la diversidad lingüística, cultural y artística a partir de la lengua extranjera, reflexionando y compartiendo las semejanzas y las diferencias entre lenguas y culturas, para actuar de forma empática, respetuosa y eficaz, y fomentar la comprensión mutua en situaciones interculturales.</p>\n<p><br /></p>\n<p><strong>CRITERIOS DE EVALUACIÓN</strong></p>\n<p>1.1. Extraer y analizar las ideas principales, la información relevante y las implicaciones generales de textos de cierta longitud, bien organizados y de cierta complejidad, orales, escritos y multimodales, sobre temas de relevancia personal o de interés público, tanto concretos como abstractos, expresados de forma clara y en la lengua estándar, incluso en entornos moderadamente ruidosos, a través de diversos soportes.</p>\n<p>1.2. Interpretar y valorar de manera crítica el contenido, la intención y los rasgos discursivos de textos de cierta longitud y complejidad, con especial énfasis en los textos académicos y de los medios de comunicación, así como de textos de ficción, sobre temas generales o más específicos, de relevancia personal o de interés público.</p>\n<p>2.1. Expresar oralmente con suficiente fluidez y corrección textos claros, coherentes, bien organizados, adecuados a la situación comunicativa y en diferentes registros sobre asuntos de relevancia personal o de interés público conocidos por el alumnado, con el fin de describir, narrar, argumentar e informar, en diferentes soportes, utilizando recursos verbales y no verbales, así como estrategias de planificación, control, compensación y cooperación.</p>\n<p>2.2. Redactar y difundir textos detallados de cierta extensión y complejidad y de estructura clara, adecuados a la situación comunicativa, a la tipología textual y a las herramientas analógicas y digitales utilizadas, corrigiendo errores que dificulten o impidan la comprensión, reformulando y organizando de manera coherente información e ideas de diversas fuentes y justificando las propias opiniones, sobre asuntos de relevancia personal o de interés público conocidos por el alumnado, haciendo un uso ético del lenguaje, respetando la propiedad intelectual y evitando<br />el plagio.</p>\n<p>3.1. Planificar, participar y colaborar asertiva y activamente, a través de diversos soportes, en situaciones interactivas sobre temas de relevancia personal o de interés público conocidos por el alumnado, mostrando iniciativa, empatía y respeto por la cortesía lingüística y la etiqueta digital, así como por las diferentes necesidades, ideas, inquietudes, iniciativas y motivaciones de las personas participantes en la interacción, y ofreciendo explicaciones, argumentos y<br />comentarios.</p>\n<p>3.2. Seleccionar, organizar y utilizar, de forma flexible y en diferentes entornos, estrategias adecuadas para iniciar, mantener y terminar la comunicación, tomar y ceder la palabra, solicitar y formular aclaraciones y explicaciones, reformular, comparar y contrastar, resumir, colaborar, debatir, resolver problemas y gestionar situaciones comprometidas.</p>\n<p>5.1. Comparar y contrastar las semejanzas y diferencias entre distintas lenguas reflexionando sobre su funcionamiento y estableciendo relaciones entre ellas.</p>\n<p>5.2. Utilizar con iniciativa y de forma creativa los conocimientos y las estrategias de mejora de la capacidad de comunicar y de aprender la lengua extranjera con apoyo de otras personas y de soportes analógicos y digitales.</p>\n<p>6.1. Actuar de forma adecuada, empática y respetuosa en situaciones interculturales construyendo vínculos entre las diferentes lenguas y culturas, analizando y rechazando cualquier tipo de discriminación, prejuicio y estereotipo, y solucionando aquellos factores socioculturales que dificulten la comunicación.</p>\n<p><strong>SABERES BÁSICOS</strong></p>\n<p><strong></strong></p>\n<p><strong>A.Comunicación <br /></strong>- Autoconfianza e iniciativa. El error como parte integrante del proceso de aprendizaje. </p>\n<p>− Estrategias de uso común para la planificación, ejecución, control y reparación de la comprensión, la producción y la coproducción de textos orales, escritos y multimodales.</p>\n<p>− Funciones comunicativas de uso común adecuadas al ámbito y al contexto comunicativo: escribir el guion del video o podcast, borrador de la infografía. </p>\n<p>- Modelos contextuales y géneros discursivos de uso común en la comprensión, producción y coproducción de textos orales, escritos y multimodales, breves y sencillos, literarios y no literarios: infografía y podcast. </p>\n<p>− Unidades lingüísticas de uso común y significados asociados a dichas unidades: forma verbales personales y no personales que indiquen acciones complejas, conjeturas o posibilidades del tiempo presente, pasado y futuro. </p>\n<p>− Léxico de uso común y de interés para el alumnado.</p>\n<p>− Convenciones ortográficas de uso común y significados e intenciones comunicativas asociados a los formatos, patrones y elementos gráficos. </p>\n<p>− Convenciones y estrategias conversacionales de uso común, en formato síncrono o asíncrono, para iniciar, mantener y terminar la comunicación, expresar el propósito y el resultado. </p>\n<p>− Recursos para el aprendizaje y estrategias de uso común de búsqueda y selección de información: diccionarios, libros de consulta, bibliotecas, recursos digitales e informáticos, etc. </p>\n<p>− Respeto de la propiedad intelectual y derechos de autor sobre las fuentes consultadas y contenidos utilizados. </p>\n<p>− Herramientas analógicas y digitales de uso común para la comprensión, producción y coproducción oral, escrita y multimodal; y plataformas virtuales de interacción, cooperación y colaboración educativa (aulas virtuales, videoconferencias, herramientas digitales colaborativas, etc.) para el aprendizaje, la comunicación y el desarrollo de proyectos con hablantes o estudiantes de la lengua extranjera. </p>\n<p><strong>B.Plurilingüismo </strong><br />-Estrategias y técnicas para responder eficazmente y con niveles crecientes de fluidez, adecuación y corrección a una necesidad comunicativa concreta a pesar de las limitaciones derivadas del nivel de competencia en la lengua extranjera y en las demás lenguas del repertorio lingüístico propio. </p>\n<p>− Estrategias de uso común para identificar, organizar, retener, recuperar y utilizar creativamente unidades lingüísticas (léxico, morfosintaxis, patrones sonoros, etc.) a partir de la comparación de las lenguas y variedades que conforman el repertorio lingüístico personal. </p>\n<p>− Estrategias y herramientas de uso común para la autoevaluación, la coevaluación y la autorreparación, analógicas y digitales, individuales y cooperativas. </p>\n<p>− Expresiones y léxico específico de uso común para intercambiar ideas sobre la comunicación, la lengua, el aprendizaje y las herramientas de comunicación y aprendizaje (metalenguaje). </p>\n<p><strong>C.Interculturalidad </strong><br />- La lengua extranjera como medio de comunicación interpersonal e internacional, fuente de información y como herramienta de participación social y de enriquecimiento personal.</p>\n<p>− Aspectos socioculturales y sociolingüísticos de uso común relativos a la vida cotidiana, las condiciones de vida y las relaciones interpersonales; convenciones sociales de uso común; lenguaje no verbal, cortesía lingüística y etiqueta digital; cultura, normas, actitudes, costumbres y valores propios de países donde se habla la lengua extranjera.</p>\n<p>− Estrategias de uso común para entender y apreciar la diversidad lingüística, cultural y artística, atendiendo a valores eco-sociales y democráticos. </p>\n<p>− Estrategias de uso común de detección y actuación ante usos discriminatorios del lenguaje verbal y no verbal. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo1t39ze-rdo47j2dg</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. Metodologías activas</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo1t39ze-rdo47j2dg</odePageId>
+      <odeBlockId>block-1776031333787-gnttai3p3</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo1t39ze-rdo47j2dg</odePageId>
+          <odeBlockId>block-1776031333787-gnttai3p3</odeBlockId>
+          <odeIdeviceId>idevice-1776031333785-7ytxd1fzp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Se empleará el aprendizaje cooperativo como metodología para la elaboración de los productos por parte del alumnado.</p>
+<p>Con especial énfasis, se aplicará en el trabajo en la sala de radio.</p>
+<p><br />Obra publicada con Licencia Creative Commons Reconocimiento Compartir igual 4.0</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776031333785-7ytxd1fzp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Se empleará el aprendizaje cooperativo como metodología para la elaboración de los productos por parte del alumnado.</p>\n<p>Con especial énfasis, se aplicará en el trabajo en la sala de radio.</p>\n<p><br />Obra publicada con Licencia Creative Commons Reconocimiento Compartir igual 4.0</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo1t39zf-3p4dfkk6h</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. Vinculación con los proyectos del centro</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Vinculación con los proyectos del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Vinculación con los proyectos del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo1t39zf-3p4dfkk6h</odePageId>
+      <odeBlockId>block-1776031451571-g8nlcw505</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo1t39zf-3p4dfkk6h</odePageId>
+          <odeBlockId>block-1776031451571-g8nlcw505</odeBlockId>
+          <odeIdeviceId>idevice-1776031451569-u0x812xi3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta Situación de aprendizaje se vincula con el PLEI, ya que se llevará a cabo la lectura de diferentes tipos de textos en coordinación con la asignatura de Geografía e Historia y Lengua Castellana y Literatura.</p>
+<p><br />Obra publicada con Licencia Creative Commons Reconocimiento Compartir igual 4.0</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776031451569-u0x812xi3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta Situación de aprendizaje se vincula con el PLEI, ya que se llevará a cabo la lectura de diferentes tipos de textos en coordinación con la asignatura de Geografía e Historia y Lengua Castellana y Literatura.</p>\n<p><br />Obra publicada con Licencia Creative Commons Reconocimiento Compartir igual 4.0</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo1t39zf-cnolw28s9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. Actividades complementarias y extraescolares</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo1t39zf-cnolw28s9</odePageId>
+      <odeBlockId>block-1776031649205-eho7p9fpw</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo1t39zf-cnolw28s9</odePageId>
+          <odeBlockId>block-1776031649205-eho7p9fpw</odeBlockId>
+          <odeIdeviceId>idevice-1776031649203-60ncwybas</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Como actividad complementaria se irá a visitar el Museo Etnográfico de Grandas de Salime "Pepe el Ferreiro". Aunque el museo no dispone de visita guiada en inglés, se ha realizado una situación de aprendizaje con otro grupo, que ha preparado una audio-guía para los alumnos participantes. Dicha auto-guía está disponible en Teams y será la utilizada durante la visita.</p>
+<p><br />Obra publicada con Licencia Creative Commons Reconocimiento Compartir igual 4.0</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776031649203-60ncwybas","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Como actividad complementaria se irá a visitar el Museo Etnográfico de Grandas de Salime \"Pepe el Ferreiro\". Aunque el museo no dispone de visita guiada en inglés, se ha realizado una situación de aprendizaje con otro grupo, que ha preparado una audio-guía para los alumnos participantes. Dicha auto-guía está disponible en Teams y será la utilizada durante la visita.</p>\n<p><br />Obra publicada con Licencia Creative Commons Reconocimiento Compartir igual 4.0</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo1t39zf-eerms1rr3</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. Atribución y fichero descargable.</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Atribución y fichero descargable.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Atribución y fichero descargable.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo1t39zf-eerms1rr3</odePageId>
+      <odeBlockId>block-1776032078921-lb8865wf2</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo1t39zf-eerms1rr3</odePageId>
+          <odeBlockId>block-1776032078921-lb8865wf2</odeBlockId>
+          <odeIdeviceId>idevice-1776032078919-pejj5gnw7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Situación de aprendizaje 5</p>
+<p>LIFE THEN, NOW AND TOMORROW © 2026 by Verónica García Fernández is licensed under CC BY-SA 4.0 </p>
+<p><br /></p>
+<p><strong>FICHERO DESCARGABLE</strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776032078919-pejj5gnw7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Situación de aprendizaje 5</p>\n<p>LIFE THEN, NOW AND TOMORROW © 2026 by Verónica García Fernández is licensed under CC BY-SA 4.0 </p>\n<p><br /></p>\n<p><strong>FICHERO DESCARGABLE</strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mo1t39zf-eerms1rr3</odePageId>
+      <odeBlockId>block-1776032354415-vz4pziubs</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo1t39zf-eerms1rr3</odePageId>
+          <odeBlockId>block-1776032354415-vz4pziubs</odeBlockId>
+          <odeIdeviceId>idevice-1776032354412-fflor39w2</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Situación de Aprendizaje 5</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">-</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Verónica García Fernández</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
